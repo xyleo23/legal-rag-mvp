@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+qdrant-client
+sentence-transformers
+langchain
+python-docx
+pymupdf
+rank-bm25
+requests
